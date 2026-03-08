@@ -9,9 +9,9 @@ services:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
       POSTGRES_DB: freelancer_db
-      POSTGRES_HOST_AUTH_METHOD: trust
       POSTGRES_SHARED_BUFFERS: 256MB
       POSTGRES_WORK_MEM: 32MB
+      
       POSTGRES_EFFECTIVE_CACHE_SIZE: 1GB
       POSTGRES_LOG_MIN_DURATION_STATEMENT: 1000
     ports:
